@@ -11,7 +11,7 @@
 
 ---
 ## Appendix
-The appendix of the paper with further details regarding the evaluation strategy, target construction, etc., can be found [here](https://github.com/Louis-Mozart/V-learning/blob/main/2027_WWW_VLearningAppendix.pdf) 
+The appendix of the paper with further details regarding the evaluation strategy, target construction, etc., can be found [here](https://github.com/Louis-Mozart/V-learning/blob/main/2027_ESWC_VLearningforConceptLearning.pdf) 
 
 ## Conceptual Overview
 
